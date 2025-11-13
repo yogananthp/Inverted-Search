@@ -1,0 +1,10 @@
+#0;are;2;f2.txt;1;f3.txt;1;#
+#2;c;1;f1.txt;1;#
+#7;how;2;f2.txt;1;f3.txt;1;#
+#7;Hallo;1;f3.txt;1;#
+#7;haii;1;f3.txt;1;#
+#15;programming;1;f1.txt;1;#
+#15;product;1;f3.txt;1;#
+#22;welcome;1;f3.txt;1;#
+#24;you?;2;f2.txt;1;f3.txt;1;#
+  
